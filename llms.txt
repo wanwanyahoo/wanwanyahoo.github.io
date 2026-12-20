@@ -23,6 +23,11 @@
 - [ไทย](https://wanwanyahoo.github.io/th/)
 - [Nederlands](https://wanwanyahoo.github.io/nl/)
 - [Polski](https://wanwanyahoo.github.io/pl/)
+- [Bahasa Melayu](https://wanwanyahoo.github.io/ms/)
+- [اردو](https://wanwanyahoo.github.io/ur/)
+- [বাংলা](https://wanwanyahoo.github.io/bn/)
+- [Filipino](https://wanwanyahoo.github.io/fil/)
+- [Kiswahili](https://wanwanyahoo.github.io/sw/)
 
 ## Products
 
