@@ -1,0 +1,116 @@
+# Danny’s Indie Apps
+
+> Official independent developer product pages and practical guides. App availability is identified on each page.
+
+## Directories
+
+- [English](https://wanwanyahoo.github.io/)
+- [العربية](https://wanwanyahoo.github.io/ar/)
+- [日本語](https://wanwanyahoo.github.io/ja/)
+- [한국어](https://wanwanyahoo.github.io/ko/)
+- [简体中文](https://wanwanyahoo.github.io/zh-hans/)
+- [繁體中文](https://wanwanyahoo.github.io/zh-hant/)
+- [Français](https://wanwanyahoo.github.io/fr/)
+- [Deutsch](https://wanwanyahoo.github.io/de/)
+- [Español](https://wanwanyahoo.github.io/es/)
+- [Português](https://wanwanyahoo.github.io/pt/)
+- [Italiano](https://wanwanyahoo.github.io/it/)
+- [Bahasa Indonesia](https://wanwanyahoo.github.io/id/)
+- [Tiếng Việt](https://wanwanyahoo.github.io/vi/)
+- [Русский](https://wanwanyahoo.github.io/ru/)
+- [Türkçe](https://wanwanyahoo.github.io/tr/)
+- [हिन्दी](https://wanwanyahoo.github.io/hi/)
+- [ไทย](https://wanwanyahoo.github.io/th/)
+- [Nederlands](https://wanwanyahoo.github.io/nl/)
+- [Polski](https://wanwanyahoo.github.io/pl/)
+
+## Products
+
+- [VibeGame: AI & Indie Games](https://wanwanyahoo.github.io/apps/vibegame/): Browse the playable library at VibeGame, pick a game, and open it to play. You can also use the iOS app to discover featured games and revisit saved picks.
+  - [Guide](https://wanwanyahoo.github.io/apps/vibegame/discover-ai-indie-games/)
+- [PrintCaliper: Photo Print](https://wanwanyahoo.github.io/apps/printcaliper/): Enter the photo dimensions in PrintCaliper, match the selected paper to your printer, export the PDF, and print at 100% when the print dialog supports it.
+  - [Guide](https://wanwanyahoo.github.io/apps/printcaliper/print-photo-at-actual-size/)
+- [Batch Photos to PC, Mac & USB](https://wanwanyahoo.github.io/apps/batch-photos/): Connect the iPhone and computer to the same local network. Select photos in Batch Photos, prepare the export, and use the address and six-digit code from the app to download a ZIP in your computer browser.
+  - [Guide](https://wanwanyahoo.github.io/apps/batch-photos/transfer-iphone-photos-to-pc/)
+- [PaperTile: Print Actual Size](https://wanwanyahoo.github.io/apps/papertile/): Choose the finished size in PaperTile, set the paper preset, preview the tiled pages, then print at the intended scale and assemble using the alignment marks.
+  - [Guide](https://wanwanyahoo.github.io/apps/papertile/print-large-sewing-pattern-at-actual-size/)
+- [Photo Measurement - FieldMark](https://wanwanyahoo.github.io/apps/fieldmark/): Import the room or furniture photo in FieldMark. Draw dimension lines, enter tape or laser readings, add notes, and export the annotated image or PDF for the installer.
+  - [Guide](https://wanwanyahoo.github.io/apps/fieldmark/annotate-furniture-measurements-on-photos/)
+- [Reverse Audio: FlipSide](https://wanwanyahoo.github.io/apps/flipside/): In FlipSide's Blind Voice Relay, two to six people share an iPhone. Each player hears only the previous voice backwards and tries to imitate it. Reveal the entire chain together at the end.
+  - [Guide](https://wanwanyahoo.github.io/apps/flipside/play-a-backwards-voice-relay/)
+- [Pomodoro Study Timer - Grow](https://wanwanyahoo.github.io/apps/grow/): Start a 25-minute focus session in Grow, take a 5-minute break, and repeat. After four completed sessions, take a longer break. Adjust the durations to fit your study routine.
+  - [Guide](https://wanwanyahoo.github.io/apps/grow/use-a-pomodoro-study-timer/)
+- [Rosa: Terço Diário](https://wanwanyahoo.github.io/apps/rosa/): No Rosa, abra o terço do dia, escolha uma dezena ou os cinco mistérios e acompanhe as contas e a narração em português do Brasil.
+  - [Guide](https://wanwanyahoo.github.io/apps/rosa/como-rezar-o-terco-diario/)
+- [敲木魚祈福：佛教念佛計數](https://wanwanyahoo.github.io/apps/wooden-fish/): 開啟敲木魚祈福，設定敲擊次數或時間目標，手動敲擊木魚，完成後在日曆查看個人練習紀錄。
+  - [Guide](https://wanwanyahoo.github.io/apps/wooden-fish/wooden-fish-chanting-counter/)
+- [Fuse Beads & Cross Stitch](https://wanwanyahoo.github.io/apps/stitchbead/): Import the image into the appropriate craft workbench, choose a grid size and color count, refine the crop, and compare the source photo with the resulting chart before saving.
+  - [Guide](https://wanwanyahoo.github.io/apps/stitchbead/turn-a-photo-into-a-cross-stitch-pattern/)
+- [ClipUnder: Video Compressor](https://wanwanyahoo.github.io/apps/clipunder/): In ClipUnder, select a video, set a custom 10 MB per-video limit, choose suitable compression settings, and check the actual output file size before uploading.
+  - [Guide](https://wanwanyahoo.github.io/apps/clipunder/compress-video-under-10mb-iphone/)
+- [NightFlash: Flash Camera](https://wanwanyahoo.github.io/apps/nightflash/): Use NightFlash's Night mode with a supported rear camera, choose a flash setting, preview the look, and take the portrait. Keep the original if you want to adjust the look later.
+  - [Guide](https://wanwanyahoo.github.io/apps/nightflash/take-flash-portraits-at-night-iphone/)
+- [BenchCalc: Builder Calculator](https://wanwanyahoo.github.io/apps/benchcalc/): Enter the original measurements in BenchCalc using their feet, inches and fractions, add or convert the dimensions, and verify the result before cutting.
+  - [Guide](https://wanwanyahoo.github.io/apps/benchcalc/add-feet-inches-fractions/)
+- [GummyRoom: Offline Party Games](https://wanwanyahoo.github.io/apps/gummyroom/): Open GummyRoom in landscape, swipe through the lobby, choose a mini-game and read its quick rules. The library includes side-by-side, pass-the-phone and solo activities.
+  - [Guide](https://wanwanyahoo.github.io/apps/gummyroom/play-party-games-on-one-phone-offline/)
+- [QingScan: PDF & Photo Scanner](https://wanwanyahoo.github.io/apps/qingscan/): Use QingScan to capture a group of loose prints or an album page. Let the app identify separate photos, refine each crop, and export the selected images as individual JPG files.
+  - [Guide](https://wanwanyahoo.github.io/apps/qingscan/scan-multiple-printed-photos-at-once/)
+- [InspectArc: Site Audit Reports](https://wanwanyahoo.github.io/apps/inspectarc/): Create a project in InspectArc, record findings with photos and locations, annotate evidence, then preview and export a PDF or CSV report.
+  - [Guide](https://wanwanyahoo.github.io/apps/inspectarc/create-a-site-inspection-photo-report/)
+- [Ayah Retreat: Quran Study](https://wanwanyahoo.github.io/apps/ayah-retreat/): Choose a published edition in Ayah Retreat, read the ayah and available translator notes, and save your own reflection with the edition and source attached.
+  - [Guide](https://wanwanyahoo.github.io/apps/ayah-retreat/study-quran-with-source-linked-notes/)
+- [Wildwood Blast](https://wanwanyahoo.github.io/apps/wildwood-blast/): Drag blocks onto the board, fill rows or columns, and clear marked lines to light the rescue path through the forest.
+  - [Guide](https://wanwanyahoo.github.io/apps/wildwood-blast/play-firefly-rescue-block-puzzles/)
+- [TwinMate: AI Twin & Memory](https://wanwanyahoo.github.io/apps/twinmate/): In TwinMate, capture the memories you choose to share, organize them in your memory library, and explore how your AI Twin develops as you add more context.
+  - [Guide](https://wanwanyahoo.github.io/apps/twinmate/organize-memories-for-your-ai-twin/)
+- [心經日課・逐段讀經](https://wanwanyahoo.github.io/apps/heart-sutra-daily/): 在心經日課中開啟逐段閱讀，讀到適合的段落後停下，下次從續讀位置接著讀，完成後查看日課紀錄。
+  - [Guide](https://wanwanyahoo.github.io/apps/heart-sutra-daily/daily-heart-sutra-reading/)
+- [Hifz Rutin: Quran Memorization](https://wanwanyahoo.github.io/apps/hifz-rutin/): In Hifz Rutin, read an ayah, hide it and recall it from memory. Rate how well you remembered it so you can revisit it in daily practice.
+  - [Guide](https://wanwanyahoo.github.io/apps/hifz-rutin/memorize-quran-with-daily-review/)
+- [PicFlock: Batch Photo Editor](https://wanwanyahoo.github.io/apps/picflock/): Edit a representative image in PicFlock, save the adjustment recipe and apply it to the batch; check individual results before exporting.
+  - [Guide](https://wanwanyahoo.github.io/apps/picflock/batch-edit-iphone-photos-consistently/)
+- [ScripturePause: Bible Study](https://wanwanyahoo.github.io/apps/scripturepause/): Open a Bible passage in ScripturePause, choose a named edition, read the Scripture and separately identified published commentary, and tie your private note to the passage and its source.
+  - [Guide](https://wanwanyahoo.github.io/apps/scripturepause/source-linked-bible-study-notes/)
+- [般若心経：学びとノート](https://wanwanyahoo.github.io/apps/heart-sutra-study/): 般若心経を開き、漢文原典や収録済みの英訳を読み、経文と注釈の出典を確認してから自分のノートを残します。
+  - [Guide](https://wanwanyahoo.github.io/apps/heart-sutra-study/study-heart-sutra-with-notes/)
+- [Bow Fish Lightning](https://wanwanyahoo.github.io/apps/bow-fish-lightning/): Aim at a fish, shoot the bow, and reel in the catch. Upgrade the bow and pulling equipment as you progress.
+  - [Guide](https://wanwanyahoo.github.io/apps/bow-fish-lightning/play-bowfishing-game/)
+- [Round Merge 3D: 2048 Quest](https://wanwanyahoo.github.io/apps/round-merge-3d/): Aim and launch a ball at another with the same number to merge into a larger numbered ball.
+  - [Guide](https://wanwanyahoo.github.io/apps/round-merge-3d/merge-number-balls-2048/)
+- [Conquer Towers: Takeover](https://wanwanyahoo.github.io/apps/conquer-towers/): Use soldier spawn, movement speed, coin and power upgrades to expand the army and capture more territory.
+  - [Guide](https://wanwanyahoo.github.io/apps/conquer-towers/tower-takeover-strategy-game/)
+- [Bomber: Build And Run](https://wanwanyahoo.github.io/apps/bomber-build-and-run/): Place bombs to generate logs, collect the materials, and build bridges to race across the course.
+  - [Guide](https://wanwanyahoo.github.io/apps/bomber-build-and-run/build-bridges-and-race/)
+- [Lumber Warrior Defense War](https://wanwanyahoo.github.io/apps/lumber-warrior/): Gather wood, earn in-game resources and invest in towers, fences and other defenses to protect the base.
+  - [Guide](https://wanwanyahoo.github.io/apps/lumber-warrior/wood-and-tower-defense/)
+- [Nakhla: Focus & Prayer](https://wanwanyahoo.github.io/apps/nakhla/): In Nakhla, set your local prayer-time calculation preferences and start a focus session. The timer can pause automatically for prayer and tracks that pause separately from ordinary breaks.
+  - [Guide](https://wanwanyahoo.github.io/apps/nakhla/focus-timer-with-prayer-pauses/)
+- [PagePack: Photo Tools & Checks](https://wanwanyahoo.github.io/apps/pagepack/): Use PagePack to create the required image versions and a delivery record. Then open that JSON record and select the actual delivered files for verification.
+  - [Guide](https://wanwanyahoo.github.io/apps/pagepack/prepare-and-verify-photo-delivery-batch/)
+- [Word Block Sudoku Challenge](https://wanwanyahoo.github.io/apps/word-block-sudoku/) (product information; public download unverified): Choose one of the Sudoku difficulty levels, fill the empty cells, and make sure each digit is used only once in its row, column and box. The app also includes word-link and block puzzles.
+  - [Guide](https://wanwanyahoo.github.io/apps/word-block-sudoku/product-guide/)
+- [Merge Block: Defense War](https://wanwanyahoo.github.io/apps/merge-block-defense-war/) (product information; public download unverified): Draft units into a formation, combine matching units to upgrade the legion, and adjust the arrangement as new waves arrive.
+  - [Guide](https://wanwanyahoo.github.io/apps/merge-block-defense-war/product-guide/)
+- [Angry Pinata : Cash Cush](https://wanwanyahoo.github.io/apps/angry-pinata/) (product information; public download unverified): Aim at suspended in-game monsters, choose and upgrade available weapons, and progress through levels.
+  - [Guide](https://wanwanyahoo.github.io/apps/angry-pinata/product-guide/)
+- [Beauty Photobomb](https://wanwanyahoo.github.io/apps/beauty-photobomb/) (product information; public download unverified): Beauty Photobomb describes three playful photo-frame modes. Match the target positions or escape the frame, depending on the challenge.
+  - [Guide](https://wanwanyahoo.github.io/apps/beauty-photobomb/product-guide/)
+- [VTube2D: Avatar Video Studio](https://wanwanyahoo.github.io/apps/vtube2d/) (product information; public download unverified): VTube2D is designed to animate a compatible 2D avatar from facial movement and record a short performance with voice and captions. Face tracking needs a supported TrueDepth device.
+  - [Guide](https://wanwanyahoo.github.io/apps/vtube2d/product-guide/)
+- [Bayan Teleprompter & Video](https://wanwanyahoo.github.io/apps/bayan/) (product information; public download unverified): Bayan is designed for creating or importing scripts, scrolling at a chosen speed, and recording a presentation with optional Pro features.
+  - [Guide](https://wanwanyahoo.github.io/apps/bayan/product-guide/)
+- [Contacts Backup Pro: vCard](https://wanwanyahoo.github.io/apps/contacts-backup/) (product information; public download unverified): Contacts Backup Pro is designed to export a vCard or CSV backup, let you save the file and preview contacts before restoration.
+  - [Guide](https://wanwanyahoo.github.io/apps/contacts-backup/product-guide/)
+- [Bible Selah: Verse of the Day](https://wanwanyahoo.github.io/apps/bible-selah/) (product information; public download unverified): Bible Selah is designed to open the daily verse in its full chapter, use bundled editions and organize saved passages with their edition.
+  - [Guide](https://wanwanyahoo.github.io/apps/bible-selah/product-guide/)
+- [Local Recorder](https://wanwanyahoo.github.io/apps/local-recorder/) (product information; public download unverified): Local Recorder is designed for audio recording and on-device speech transcription with searchable transcript lines and export options.
+  - [Guide](https://wanwanyahoo.github.io/apps/local-recorder/product-guide/)
+- [Idle Zombie Miner Tycoon: Gold](https://wanwanyahoo.github.io/apps/idle-zombie-miner/) (product information; public download unverified): The simulator is designed around managing virtual mining operations, hiring managers and reinvesting in-game currency into upgrades.
+  - [Guide](https://wanwanyahoo.github.io/apps/idle-zombie-miner/product-guide/)
+- [Angry Hero: Hit And Run 3D](https://wanwanyahoo.github.io/apps/angry-hero/) (product information; public download unverified): The action game description involves running, jumping and fighting through 3D environments, using different skills and weapons to progress.
+  - [Guide](https://wanwanyahoo.github.io/apps/angry-hero/product-guide/)
+- [123 Freeze](https://wanwanyahoo.github.io/apps/123-freeze/) (product information; public download unverified): The game description includes a stop-and-go mode. Move while movement is allowed, stop when the signal changes, and try to reach the finish.
+  - [Guide](https://wanwanyahoo.github.io/apps/123-freeze/product-guide/)
+- [合成动物园](https://wanwanyahoo.github.io/apps/zodiac-zoo/) (product information; public download unverified): 合成动物园以十二生肖小动物为题材，玩家在关卡中合成动物并规划空间，挑战逐步升级的策略。
+  - [Guide](https://wanwanyahoo.github.io/apps/zodiac-zoo/product-guide/)
