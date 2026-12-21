@@ -1,0 +1,29 @@
+{
+  "page_points": [
+    595.2756,
+    841.8898
+  ],
+  "frame_rects_pt": [
+    [
+      14.17323,
+      544.252,
+      425.1969,
+      283.4646
+    ],
+    [
+      14.17323,
+      110.5512,
+      283.4646,
+      425.1969
+    ]
+  ],
+  "frame_size_mm": [
+    100,
+    150
+  ],
+  "margin_mm": 5,
+  "gap_mm": 3,
+  "sha256": "b72353949fd71bc5ea8d7bff2c28ff93a6c7641ca3af2ff32c6a7b6a3b16aebb",
+  "source": "Luca Bravo / Unsplash, original bundled StudioLake sample repeated",
+  "verified": true
+}
