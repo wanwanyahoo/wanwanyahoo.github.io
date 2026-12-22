@@ -101,6 +101,7 @@
   - [اردو (PK): iCloud کے بغیر iPhone سے PC پر بہت سی تصاویر کیسے منتقل کریں؟](https://wanwanyahoo.github.io/apps/batch-photos/ur/transfer-iphone-photos-to-pc/)
   - [Tiếng Việt: Cách chuyển nhiều ảnh từ iPhone sang PC không cần iCloud?](https://wanwanyahoo.github.io/apps/batch-photos/vi/transfer-iphone-photos-to-pc/)
 - [PaperTile: Print Actual Size](https://wanwanyahoo.github.io/apps/papertile/): Choose the finished size in PaperTile, set the paper preset, preview the tiled pages, then print at the intended scale and assemble using the alignment marks.
+- [Fix PDF sewing patterns that print too small](https://wanwanyahoo.github.io/apps/papertile/why-sewing-pattern-pdf-prints-too-small/): Check the 100 mm or 2-inch test square, select A4 or Letter, and verify tile overlap with a tested PaperTile export.
   - [Guide](https://wanwanyahoo.github.io/apps/papertile/print-large-sewing-pattern-at-actual-size/)
   - [English (US): How can I print a large sewing pattern at actual size on A4 or Letter?](https://wanwanyahoo.github.io/apps/papertile/print-large-sewing-pattern-at-actual-size/)
   - [العربية (SA): كيف أطبع باترون خياطة كبيراً بمقاسه على أوراق A4؟](https://wanwanyahoo.github.io/apps/papertile/ar/print-large-sewing-pattern-at-actual-size/)
