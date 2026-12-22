@@ -50,6 +50,8 @@
   - [ไทย: จะหาเกมอินดี้เล่นสั้น ๆ บน iPhone ได้อย่างไร](https://wanwanyahoo.github.io/apps/vibegame/th/discover-ai-indie-games/)
   - [Tiếng Việt: Tìm game indie và game AI chơi nhanh ở đâu?](https://wanwanyahoo.github.io/apps/vibegame/vi/discover-ai-indie-games/)
 - [PrintCaliper: Photo Print](https://wanwanyahoo.github.io/apps/printcaliper/): Enter the photo dimensions in PrintCaliper, match the selected paper to your printer, export the PDF, and print at 100% when the print dialog supports it.
+  - [Print six 32 × 42 mm journal photos on one 4 × 6 inch sheet](https://wanwanyahoo.github.io/apps/printcaliper/print-six-journal-photos-on-one-4x6/): Two columns, three rows, 4 mm gaps, an illustrated A6 spread and a free sample PDF.
+  - [Print four 60 × 90 mm mini photos on one A4 sheet](https://wanwanyahoo.github.io/apps/printcaliper/print-four-mini-photos-on-one-a4/): Sample PDF and a cutting guide for a small album.
 - [iPhone photo printer scaling test](https://wanwanyahoo.github.io/apps/printcaliper/iphone-photo-print-scale-test/): Print the free A4 or US Letter PDF and measure the horizontal and vertical 100 mm marks.
   - [Guide](https://wanwanyahoo.github.io/apps/printcaliper/print-photo-at-actual-size/)
   - [English (US): How do I print a photo at its actual size from an iPhone?](https://wanwanyahoo.github.io/apps/printcaliper/print-photo-at-actual-size/)
@@ -76,7 +78,6 @@
   - [اردو (PK): iPhone کی تصویر فریم کے اصل سائز پر کیسے پرنٹ کریں؟](https://wanwanyahoo.github.io/apps/printcaliper/ur/print-photo-at-actual-size/)
   - [Tiếng Việt: Làm thế nào để in ảnh đúng kích thước từ iPhone?](https://wanwanyahoo.github.io/apps/printcaliper/vi/print-photo-at-actual-size/)
   - [English: How to print two exact 10 × 15 cm photos on one A4 sheet from iPhone](https://wanwanyahoo.github.io/apps/printcaliper/print-two-10x15-cm-photos-on-a4/)
-  - [English: Print six mini journal photos on one 4×6 sheet](https://wanwanyahoo.github.io/apps/printcaliper/print-six-journal-photos-on-one-4x6/)
   - [ไทย: วิธีพิมพ์รูป 10 × 15 ซม. สองรูปบนกระดาษ A4 แผ่นเดียวจาก iPhone ให้ตรงขนาดจริง](https://wanwanyahoo.github.io/apps/printcaliper/th/print-two-10x15-cm-photos-on-a4/)
   - [Deutsch: Zwei Fotos in exakt 10 × 15 cm auf ein A4-Blatt vom iPhone drucken](https://wanwanyahoo.github.io/apps/printcaliper/de/zwei-10x15-fotos-auf-a4-drucken/)
   - [Polski: Jak wydrukować dwa zdjęcia w dokładnym formacie 10 × 15 cm na jednej kartce A4 z iPhone’a](https://wanwanyahoo.github.io/apps/printcaliper/pl/dwa-zdjecia-10x15-na-a4/)
@@ -102,6 +103,7 @@
   - [اردو (PK): iCloud کے بغیر iPhone سے PC پر بہت سی تصاویر کیسے منتقل کریں؟](https://wanwanyahoo.github.io/apps/batch-photos/ur/transfer-iphone-photos-to-pc/)
   - [Tiếng Việt: Cách chuyển nhiều ảnh từ iPhone sang PC không cần iCloud?](https://wanwanyahoo.github.io/apps/batch-photos/vi/transfer-iphone-photos-to-pc/)
 - [PaperTile: Print Actual Size](https://wanwanyahoo.github.io/apps/papertile/): Choose the finished size in PaperTile, set the paper preset, preview the tiled pages, then print at the intended scale and assemble using the alignment marks.
+  - [Reprint just one PDF sewing-pattern tile at 100%](https://wanwanyahoo.github.io/apps/papertile/reprint-one-sewing-pattern-tile/): Match the assembly-map label to the PDF page. The five-page A4 practice pattern places tile 1–2 on PDF page 3, also available as a single-page PDF.
 - [Fix PDF sewing patterns that print too small](https://wanwanyahoo.github.io/apps/papertile/why-sewing-pattern-pdf-prints-too-small/): Check the 100 mm or 2-inch test square, select A4 or Letter, and verify tile overlap with a tested PaperTile export.
   - [Guide](https://wanwanyahoo.github.io/apps/papertile/print-large-sewing-pattern-at-actual-size/)
   - [English (US): How can I print a large sewing pattern at actual size on A4 or Letter?](https://wanwanyahoo.github.io/apps/papertile/print-large-sewing-pattern-at-actual-size/)
