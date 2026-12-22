@@ -119,4 +119,5 @@ https://wanwanyahoo.github.io/apps/printcaliper/vi/print-photo-at-actual-size/
 https://wanwanyahoo.github.io/apps/printcaliper/zh-hans/
 https://wanwanyahoo.github.io/apps/printcaliper/zh-hant/
 https://wanwanyahoo.github.io/apps/printcaliper/print-four-mini-photos-on-one-a4/
+https://wanwanyahoo.github.io/apps/printcaliper/print-six-journal-photos-on-one-4x6/
 https://wanwanyahoo.github.io/apps/papertile/reprint-one-sewing-pattern-tile/

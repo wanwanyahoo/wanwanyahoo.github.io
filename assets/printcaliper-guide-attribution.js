@@ -6,4 +6,7 @@ if (guideSource === 'pinterest') {
     storeUrl.searchParams.set('ct', link.dataset.pinterestCampaign);
     link.href = storeUrl.href;
   }
+  for (const link of document.querySelectorAll('a[data-pinterest-signup]')) {
+    link.href = link.dataset.pinterestSignup;
+  }
 }

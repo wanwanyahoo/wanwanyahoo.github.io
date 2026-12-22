@@ -76,6 +76,7 @@
   - [اردو (PK): iPhone کی تصویر فریم کے اصل سائز پر کیسے پرنٹ کریں؟](https://wanwanyahoo.github.io/apps/printcaliper/ur/print-photo-at-actual-size/)
   - [Tiếng Việt: Làm thế nào để in ảnh đúng kích thước từ iPhone?](https://wanwanyahoo.github.io/apps/printcaliper/vi/print-photo-at-actual-size/)
   - [English: How to print two exact 10 × 15 cm photos on one A4 sheet from iPhone](https://wanwanyahoo.github.io/apps/printcaliper/print-two-10x15-cm-photos-on-a4/)
+  - [English: Print six mini journal photos on one 4×6 sheet](https://wanwanyahoo.github.io/apps/printcaliper/print-six-journal-photos-on-one-4x6/)
   - [ไทย: วิธีพิมพ์รูป 10 × 15 ซม. สองรูปบนกระดาษ A4 แผ่นเดียวจาก iPhone ให้ตรงขนาดจริง](https://wanwanyahoo.github.io/apps/printcaliper/th/print-two-10x15-cm-photos-on-a4/)
   - [Deutsch: Zwei Fotos in exakt 10 × 15 cm auf ein A4-Blatt vom iPhone drucken](https://wanwanyahoo.github.io/apps/printcaliper/de/zwei-10x15-fotos-auf-a4-drucken/)
   - [Polski: Jak wydrukować dwa zdjęcia w dokładnym formacie 10 × 15 cm na jednej kartce A4 z iPhone’a](https://wanwanyahoo.github.io/apps/printcaliper/pl/dwa-zdjecia-10x15-na-a4/)
