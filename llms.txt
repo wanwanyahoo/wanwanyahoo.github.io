@@ -50,6 +50,7 @@
   - [ไทย: จะหาเกมอินดี้เล่นสั้น ๆ บน iPhone ได้อย่างไร](https://wanwanyahoo.github.io/apps/vibegame/th/discover-ai-indie-games/)
   - [Tiếng Việt: Tìm game indie và game AI chơi nhanh ở đâu?](https://wanwanyahoo.github.io/apps/vibegame/vi/discover-ai-indie-games/)
 - [PrintCaliper: Photo Print](https://wanwanyahoo.github.io/apps/printcaliper/): Enter the photo dimensions in PrintCaliper, match the selected paper to your printer, export the PDF, and print at 100% when the print dialog supports it.
+  - [English (US): PrintCaliper vs. Print to Size, with US prices, features, and a 4×6 layout](https://wanwanyahoo.github.io/apps/printcaliper/print-to-size-alternative/)
   - [Print six 32 × 42 mm journal photos on one 4 × 6 inch sheet](https://wanwanyahoo.github.io/apps/printcaliper/print-six-journal-photos-on-one-4x6/): Two columns, three rows, 4 mm gaps, an illustrated A6 spread and a free sample PDF.
   - [Print four 60 × 90 mm mini photos on one A4 sheet](https://wanwanyahoo.github.io/apps/printcaliper/print-four-mini-photos-on-one-a4/): Sample PDF and a cutting guide for a small album.
 - [iPhone photo printer scaling test](https://wanwanyahoo.github.io/apps/printcaliper/iphone-photo-print-scale-test/): Print the free A4 or US Letter PDF and measure the horizontal and vertical 100 mm marks.
