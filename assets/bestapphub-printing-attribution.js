@@ -15,8 +15,16 @@
   };
   const campaign = campaigns[app];
   const incoming = new URLSearchParams(location.search);
-  const tags = { utm_source: "bestapphub", utm_medium: "referral", utm_campaign: "printing_guides" };
-  if (!campaign || Object.entries(tags).some(([key, value]) => incoming.get(key) !== value)) return;
+  const topic = incoming.get("utm_campaign");
+  const topicTokens = {
+    printing_guides: campaign?.token,
+    chatgpt_journal_stickers: { printcaliper: "pc_bah_gpt_stickers", papertile: "pt_bah_gpt_stickers" }[app],
+    iphone_actual_size_printing: { printcaliper: "pc_bah_iphone_actual_size", papertile: "pt_bah_iphone_actual_size" }[app],
+  };
+  const token = Object.hasOwn(topicTokens, topic) ? topicTokens[topic] : null;
+  const tags = { utm_source: "bestapphub", utm_medium: "referral", utm_campaign: topic };
+  if (!token || Object.entries(tags).some(([key, value]) => incoming.get(key) !== value)) return;
+  const collectionSignup = topic === "printing_guides";
 
   const signupURL = new URL(campaign.signup);
   if (campaign.source) {
@@ -30,10 +38,10 @@
       const url = new URL(link.href, location.href);
       if (url.hostname === "apps.apple.com" && url.pathname.endsWith(`/id${campaign.appleId}`)) {
         if (!url.searchParams.has("pt")) url.searchParams.set("pt", "122771869");
-        url.searchParams.set("ct", campaign.token);
+        url.searchParams.set("ct", token);
         url.searchParams.set("mt", "8");
         link.href = url.href;
-      } else if (url.origin === signupURL.origin && url.pathname === signupURL.pathname) {
+      } else if (collectionSignup && url.origin === signupURL.origin && url.pathname === signupURL.pathname) {
         link.href = signupURL.href;
         hasSignup = true;
       } else if (url.origin === location.origin && url.pathname !== location.pathname
@@ -42,7 +50,7 @@
         link.href = url.href;
       }
     }
-    if (hasSignup) return;
+    if (!collectionSignup || hasSignup) return;
     const content = document.querySelector("main article, main");
     if (!content) return;
     const locale = document.documentElement.lang.split("-")[0];
