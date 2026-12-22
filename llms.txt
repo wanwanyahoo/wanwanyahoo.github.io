@@ -69,6 +69,7 @@
   - [हिन्दी: iPhone से फोटो फ्रेम के सही आकार में कैसे प्रिंट करें?](https://wanwanyahoo.github.io/apps/printcaliper/hi/print-photo-at-actual-size/)
   - [Bahasa Indonesia: Bagaimana mencetak foto iPhone sesuai ukuran bingkai?](https://wanwanyahoo.github.io/apps/printcaliper/id/print-photo-at-actual-size/)
   - [日本語: iPhoneで写真を指定した実寸サイズで印刷するには？](https://wanwanyahoo.github.io/apps/printcaliper/ja/print-photo-actual-size/)
+  - [日本語: iPhoneでL判写真4枚をA4にまとめて実寸印刷する方法](https://wanwanyahoo.github.io/apps/printcaliper/ja/print-four-l-size-photos-on-a4/)
   - [Bahasa Melayu: Bagaimana mencetak foto iPhone pada saiz yang tepat?](https://wanwanyahoo.github.io/apps/printcaliper/ms/print-photo-at-actual-size/)
   - [Português (BR): Como imprimir uma foto do iPhone no tamanho exato do porta-retrato?](https://wanwanyahoo.github.io/apps/printcaliper/pt/print-photo-at-actual-size/)
   - [Português (PT): Como imprimir uma foto do iPhone no tamanho exato do porta-retrato?](https://wanwanyahoo.github.io/apps/printcaliper/pt/print-photo-at-actual-size/)

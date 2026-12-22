@@ -33,6 +33,7 @@ https://wanwanyahoo.github.io/apps/papertile/print-large-sewing-pattern-at-actua
 https://wanwanyahoo.github.io/apps/papertile/pt-br/
 https://wanwanyahoo.github.io/apps/papertile/pt/imprimir-molde-32x40-quatro-folhas/
 https://wanwanyahoo.github.io/apps/papertile/pt/print-large-sewing-pattern-at-actual-size/
+https://wanwanyahoo.github.io/apps/papertile/reprint-one-sewing-pattern-tile/
 https://wanwanyahoo.github.io/apps/papertile/ru/
 https://wanwanyahoo.github.io/apps/papertile/sw/
 https://wanwanyahoo.github.io/apps/papertile/sw/print-large-sewing-pattern-at-actual-size/
@@ -85,6 +86,7 @@ https://wanwanyahoo.github.io/apps/printcaliper/id/print-photo-at-actual-size/
 https://wanwanyahoo.github.io/apps/printcaliper/iphone-photo-print-scale-test/
 https://wanwanyahoo.github.io/apps/printcaliper/it/
 https://wanwanyahoo.github.io/apps/printcaliper/ja/
+https://wanwanyahoo.github.io/apps/printcaliper/ja/print-four-l-size-photos-on-a4/
 https://wanwanyahoo.github.io/apps/printcaliper/ja/print-photo-actual-size/
 https://wanwanyahoo.github.io/apps/printcaliper/ko/
 https://wanwanyahoo.github.io/apps/printcaliper/ms/
@@ -94,7 +96,9 @@ https://wanwanyahoo.github.io/apps/printcaliper/no/
 https://wanwanyahoo.github.io/apps/printcaliper/pl/
 https://wanwanyahoo.github.io/apps/printcaliper/pl/dwa-zdjecia-10x15-na-a4/
 https://wanwanyahoo.github.io/apps/printcaliper/pl/iphone-photo-print-scale-test/
+https://wanwanyahoo.github.io/apps/printcaliper/print-four-mini-photos-on-one-a4/
 https://wanwanyahoo.github.io/apps/printcaliper/print-photo-at-actual-size/
+https://wanwanyahoo.github.io/apps/printcaliper/print-six-journal-photos-on-one-4x6/
 https://wanwanyahoo.github.io/apps/printcaliper/print-two-10x15-cm-photos-on-a4/
 https://wanwanyahoo.github.io/apps/printcaliper/pt-br/
 https://wanwanyahoo.github.io/apps/printcaliper/pt-pt/
@@ -118,6 +122,3 @@ https://wanwanyahoo.github.io/apps/printcaliper/vi/
 https://wanwanyahoo.github.io/apps/printcaliper/vi/print-photo-at-actual-size/
 https://wanwanyahoo.github.io/apps/printcaliper/zh-hans/
 https://wanwanyahoo.github.io/apps/printcaliper/zh-hant/
-https://wanwanyahoo.github.io/apps/printcaliper/print-four-mini-photos-on-one-a4/
-https://wanwanyahoo.github.io/apps/printcaliper/print-six-journal-photos-on-one-4x6/
-https://wanwanyahoo.github.io/apps/papertile/reprint-one-sewing-pattern-tile/
