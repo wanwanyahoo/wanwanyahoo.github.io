@@ -50,6 +50,7 @@
   - [ไทย: จะหาเกมอินดี้เล่นสั้น ๆ บน iPhone ได้อย่างไร](https://wanwanyahoo.github.io/apps/vibegame/th/discover-ai-indie-games/)
   - [Tiếng Việt: Tìm game indie và game AI chơi nhanh ở đâu?](https://wanwanyahoo.github.io/apps/vibegame/vi/discover-ai-indie-games/)
 - [PrintCaliper: Photo Print](https://wanwanyahoo.github.io/apps/printcaliper/): Enter the photo dimensions in PrintCaliper, match the selected paper to your printer, export the PDF, and print at 100% when the print dialog supports it.
+- [iPhone photo printer scaling test](https://wanwanyahoo.github.io/apps/printcaliper/iphone-photo-print-scale-test/): Print the free A4 or US Letter PDF and measure the horizontal and vertical 100 mm marks.
   - [Guide](https://wanwanyahoo.github.io/apps/printcaliper/print-photo-at-actual-size/)
   - [English (US): How do I print a photo at its actual size from an iPhone?](https://wanwanyahoo.github.io/apps/printcaliper/print-photo-at-actual-size/)
   - [العربية (SA): كيف أطبع صورة من الآيفون بالمقاس الصحيح؟](https://wanwanyahoo.github.io/apps/printcaliper/ar/print-photo-exact-size/)
