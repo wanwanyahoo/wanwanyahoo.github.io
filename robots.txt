@@ -17,3 +17,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://wanwanyahoo.github.io/sitemap.xml
+Sitemap: https://wanwanyahoo.github.io/sitemap-printing.txt
