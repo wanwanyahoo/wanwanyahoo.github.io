@@ -263,6 +263,8 @@
   - [ไทย: เล่นเกมกับเพื่อนบน iPhone เครื่องเดียวโดยไม่ต่อเน็ตอย่างไร](https://wanwanyahoo.github.io/apps/gummyroom/th/play-party-games-on-one-phone-offline/)
   - [Tiếng Việt: Cách chơi game nhóm offline trên một iPhone?](https://wanwanyahoo.github.io/apps/gummyroom/vi/play-party-games-on-one-phone-offline/)
 - [QingScan: PDF & Photo Scanner](https://wanwanyahoo.github.io/apps/qingscan/): Use QingScan to capture a group of loose prints or an album page. Let the app identify separate photos, refine each crop, and export the selected images as individual JPG files.
+  - [Compare QingScan vs CamScanner in English](https://wanwanyahoo.github.io/apps/qingscan/camscanner-alternative/): US prices, free scanning, old-album photo splitting, PDF compression and ID scanning.
+  - [轻扫对比扫描全能王（简体中文）](https://wanwanyahoo.github.io/apps/qingscan/zh-hans/camscanner-alternative/): 美区价格、免费扫描、老相册分张和 PDF 限额压缩实图。
   - [Guide](https://wanwanyahoo.github.io/apps/qingscan/scan-multiple-printed-photos-at-once/)
   - [English (US): How can I scan several old printed photos at once with my iPhone?](https://wanwanyahoo.github.io/apps/qingscan/scan-multiple-printed-photos-at-once/)
   - [العربية (SA): كيف أمسح عدة صور ورقية قديمة بالآيفون مرة واحدة؟](https://wanwanyahoo.github.io/apps/qingscan/ar/scan-multiple-printed-photos-at-once/)
