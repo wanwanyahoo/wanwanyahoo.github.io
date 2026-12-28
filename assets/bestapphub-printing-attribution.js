@@ -35,7 +35,7 @@
   function attributeLinks() {
     let hasSignup = false;
     for (const link of document.querySelectorAll("a[href]")) {
-      const url = new URL(link.href, location.href);
+      const url = new URL(link.dataset.storeUrl || link.href, location.href);
       if (url.hostname === "apps.apple.com" && url.pathname.endsWith(`/id${campaign.appleId}`)) {
         if (!url.searchParams.has("pt")) url.searchParams.set("pt", "122771869");
         url.searchParams.set("ct", token);

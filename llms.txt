@@ -50,6 +50,10 @@
   - [ไทย: จะหาเกมอินดี้เล่นสั้น ๆ บน iPhone ได้อย่างไร](https://wanwanyahoo.github.io/apps/vibegame/th/discover-ai-indie-games/)
   - [Tiếng Việt: Tìm game indie và game AI chơi nhanh ở đâu?](https://wanwanyahoo.github.io/apps/vibegame/vi/discover-ai-indie-games/)
 - [PrintCaliper: Photo Print](https://wanwanyahoo.github.io/apps/printcaliper/): Enter the photo dimensions in PrintCaliper, match the selected paper to your printer, export the PDF, and print at 100% when the print dialog supports it.
+  - [ภาษาไทย: วิธีพิมพ์รูป 10 × 15 ซม. สองรูปบน A4](https://wanwanyahoo.github.io/apps/printcaliper/th/print-two-10x15-cm-photos-on-a4/): คู่มือ iPhone พร้อมไฟล์ A4 ที่ส่งออกจริงและแผ่นตรวจสเกล 100 มม.
+  - [ภาษาไทย: PDF ตัวอย่าง 10 × 15 ซม. สองรูปบน A4](https://wanwanyahoo.github.io/assets/printcaliper-th-a4-two-10x15.pdf): หนึ่งหน้า A4 กรอบภาพสองกรอบ ขนาดกรอบละ 100 × 150 มม.
+  - [ภาษาไทย: เปรียบเทียบ PrintCaliper กับ Print to Size](https://bestapphub.com/th/compare/printcaliper-vs-print-to-size/): ราคา App Store ไทยและการจัดรูปตามขนาดจริง พร้อมตัวอย่าง A4
+  - [日本語: PrintCaliper と Print to Size の比較](https://bestapphub.com/ja/compare/printcaliper-vs-print-to-size/): 実寸プリントとレイアウトの比較。L判をA4に4枚配置する手順にリンク。
   - [English (US): PrintCaliper vs. Print to Size, with US prices, features, and a 4×6 layout](https://bestapphub.com/compare/printcaliper-vs-print-to-size/)
   - [Print six 32 × 42 mm journal photos on one 4 × 6 inch sheet](https://wanwanyahoo.github.io/apps/printcaliper/print-six-journal-photos-on-one-4x6/): Two columns, three rows, 4 mm gaps, an illustrated A6 spread and a free sample PDF.
   - [Print four 60 × 90 mm mini photos on one A4 sheet](https://wanwanyahoo.github.io/apps/printcaliper/print-four-mini-photos-on-one-a4/): Sample PDF and a cutting guide for a small album.
