@@ -105,6 +105,7 @@ https://wanwanyahoo.github.io/apps/printcaliper/pt-pt/
 https://wanwanyahoo.github.io/apps/printcaliper/pt/print-photo-at-actual-size/
 https://wanwanyahoo.github.io/apps/printcaliper/ro/
 https://wanwanyahoo.github.io/apps/printcaliper/ru/
+https://wanwanyahoo.github.io/apps/printcaliper/ru/dva-foto-10x15-na-a4/
 https://wanwanyahoo.github.io/apps/printcaliper/sk/
 https://wanwanyahoo.github.io/apps/printcaliper/sv/
 https://wanwanyahoo.github.io/apps/printcaliper/sw/

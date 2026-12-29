@@ -1,0 +1,38 @@
+{
+  "app": "PrintCaliper",
+  "app_version": "1.0.2",
+  "build": "7",
+  "simulator": "iPhone 17 Pro Max, iOS 26.5",
+  "locale": "ru_RU",
+  "method": "Generated via the app export screen. Verified PDF MediaBox, two distinct /Image XObjects, clipping rectangles, and saved layout.",
+  "page_count": 1,
+  "page_mm": [
+    210.0,
+    297.0
+  ],
+  "photo_frames": [
+    {
+      "image": "/Im1",
+      "rectangle_mm": [
+        5.0,
+        192.0,
+        150.0,
+        100.0
+      ]
+    },
+    {
+      "image": "/Im2",
+      "rectangle_mm": [
+        5.0,
+        39.0,
+        100.0,
+        150.0
+      ]
+    }
+  ],
+  "layout_margins_mm": 5,
+  "layout_spacing_mm": 3,
+  "physical_print_verified": false,
+  "pdf_sha256": "7220211e30e6b764ca00a422e5bba558413fff0b34954d76a6afc25ef4f3cb62",
+  "capture_date": "2026-12-29"
+}
