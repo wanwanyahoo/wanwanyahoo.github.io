@@ -1,18 +1,9 @@
-.printcaliper-store-entry { margin-block: .8rem 1.1rem; }
+.printcaliper-store-entry { margin-block: 1.25rem 1.5rem; }
 .printcaliper-store-entry .printcaliper-store-button {
-  display: inline-flex;
-  align-items: center;
-  min-height: 44px;
-  max-width: 100%;
-  box-sizing: border-box;
-  padding: .65rem 1rem;
-  border: 2px solid transparent;
-  border-radius: .65rem;
-  background-color: #174c3a;
-  color: #fff;
-  font-weight: 700;
-  line-height: 1.45;
-  text-decoration: none;
+  display: inline-block;
+  width: min(264px, 100%);
+  vertical-align: middle;
 }
-.printcaliper-store-entry .printcaliper-store-button:hover { background-color: #123d30; color: #fff; }
+.printcaliper-store-entry .printcaliper-store-button img { display: block; width: 100%; height: auto; }
+.printcaliper-store-entry .printcaliper-store-label { display: block; margin-block-start: .35rem; }
 .printcaliper-store-entry .printcaliper-store-button:focus-visible { outline: 2px solid #895921; outline-offset: 3px; }
