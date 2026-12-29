@@ -1,0 +1,5 @@
+.two-photo-steps { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr)); gap:1rem; }
+.two-photo-steps figure { margin:0; min-width:0; }
+.two-photo-steps img { display:block; width:100%; max-width:360px; height:auto; margin-inline:auto; border:1px solid #d8e1dc; border-radius:.7rem; }
+.two-photo-steps figcaption { margin:.6rem 0 1rem; }
+.two-photo-sample img { display:block; max-width:min(100%,480px); height:auto; margin-inline:auto; border:1px solid #d8e1dc; }
