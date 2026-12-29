@@ -122,3 +122,4 @@ https://wanwanyahoo.github.io/apps/printcaliper/vi/
 https://wanwanyahoo.github.io/apps/printcaliper/vi/print-photo-at-actual-size/
 https://wanwanyahoo.github.io/apps/printcaliper/zh-hans/
 https://wanwanyahoo.github.io/apps/printcaliper/zh-hant/
+https://wanwanyahoo.github.io/truesize-support/print-two-4x6-us-letter-iphone.html
