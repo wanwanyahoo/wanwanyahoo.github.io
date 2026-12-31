@@ -319,7 +319,7 @@
   - [Português (BR): Como resgatar os vaga-lumes no Wildwood Blast?](https://wanwanyahoo.github.io/apps/wildwood-blast/pt/play-firefly-rescue-block-puzzles/)
   - [ไทย: จะช่วยหิ่งห้อยใน Wildwood Blast ได้อย่างไร](https://wanwanyahoo.github.io/apps/wildwood-blast/th/play-firefly-rescue-block-puzzles/)
   - [Tiếng Việt: Cách cứu đom đóm trong Wildwood Blast?](https://wanwanyahoo.github.io/apps/wildwood-blast/vi/play-firefly-rescue-block-puzzles/)
-- [TwinMate: AI Twin & Memory](https://wanwanyahoo.github.io/apps/twinmate/): In TwinMate, capture the memories you choose to share, organize them in your memory library, and explore how your AI Twin develops as you add more context.
+- [TwinMate: Friends & Couples](https://wanwanyahoo.github.io/apps/twinmate/): Three-question friendship quizzes, browser invitations and private picks on iPhone. See the [official web quiz site](https://twinmate.me/).
   - [Guide](https://wanwanyahoo.github.io/apps/twinmate/organize-memories-for-your-ai-twin/)
   - [English (US): How do I build a personal AI twin from everyday memories?](https://wanwanyahoo.github.io/apps/twinmate/organize-memories-for-your-ai-twin/)
   - [العربية (SA): كيف أبني توأماً رقمياً من ذكرياتي الشخصية؟](https://wanwanyahoo.github.io/apps/twinmate/ar/organize-memories-for-your-ai-twin/)
