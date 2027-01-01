@@ -50,6 +50,8 @@
   - [ไทย: จะหาเกมอินดี้เล่นสั้น ๆ บน iPhone ได้อย่างไร](https://wanwanyahoo.github.io/apps/vibegame/th/discover-ai-indie-games/)
   - [Tiếng Việt: Tìm game indie và game AI chơi nhanh ở đâu?](https://wanwanyahoo.github.io/apps/vibegame/vi/discover-ai-indie-games/)
 - [PrintCaliper: Photo Print](https://wanwanyahoo.github.io/apps/printcaliper/): Enter the photo dimensions in PrintCaliper, match the selected paper to your printer, export the PDF, and print at 100% when the print dialog supports it.
+  - [Two different 4×6 photos on one US Letter sheet](https://wanwanyahoo.github.io/truesize-support/print-two-4x6-us-letter-iphone.html): automatic 90° placement in PrintCaliper, manual Pages workflow, measured PDF.
+  - [Print 5×7 and 8×10 photos at actual size on US Letter](https://wanwanyahoo.github.io/apps/printcaliper/print-5x7-8x10-photos-on-letter/): margin calculation, crop guidance and two-page calibration PDF.
   - [Русский: два разных фото 10 × 15 см на одном листе A4](https://wanwanyahoo.github.io/apps/printcaliper/ru/dva-foto-10x15-na-a4/): инструкция для iPhone, русские снимки экрана, PDF из приложения и проверка масштаба на 100 мм.
   - [ภาษาไทย: วิธีพิมพ์รูป 10 × 15 ซม. สองรูปบน A4](https://wanwanyahoo.github.io/apps/printcaliper/th/print-two-10x15-cm-photos-on-a4/): คู่มือ iPhone พร้อมไฟล์ A4 ที่ส่งออกจริงและแผ่นตรวจสเกล 100 มม.
   - [ภาษาไทย: PDF ตัวอย่าง 10 × 15 ซม. สองรูปบน A4](https://wanwanyahoo.github.io/assets/printcaliper-th-a4-two-10x15.pdf): หนึ่งหน้า A4 กรอบภาพสองกรอบ ขนาดกรอบละ 100 × 150 มม.

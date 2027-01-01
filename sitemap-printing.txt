@@ -96,6 +96,7 @@ https://wanwanyahoo.github.io/apps/printcaliper/no/
 https://wanwanyahoo.github.io/apps/printcaliper/pl/
 https://wanwanyahoo.github.io/apps/printcaliper/pl/dwa-zdjecia-10x15-na-a4/
 https://wanwanyahoo.github.io/apps/printcaliper/pl/iphone-photo-print-scale-test/
+https://wanwanyahoo.github.io/apps/printcaliper/print-5x7-8x10-photos-on-letter/
 https://wanwanyahoo.github.io/apps/printcaliper/print-four-mini-photos-on-one-a4/
 https://wanwanyahoo.github.io/apps/printcaliper/print-photo-at-actual-size/
 https://wanwanyahoo.github.io/apps/printcaliper/print-six-journal-photos-on-one-4x6/
